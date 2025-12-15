@@ -62,3 +62,17 @@ Berdasarkan hasil training terakhir:
    docker run -p 8501:8501 stroke-prediction
 
    ```
+
+```text
+MLOPS-9-RB
+├── healthcare-dataset-stroke-data.csv
+├── train_model.py
+├── app.py
+├── Dockerfile
+├── requirements.txt
+├── best_model.pkl
+├── encoders.pkl
+├── scaler.pkl
+└── README.md
+
+```
